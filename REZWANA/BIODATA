@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+</head>
+<body>
+    <h1>Biodata of Rezwana</h1>
+    <img src="REZWANA.jpg" height="120" weidth="120">
+    <P>Name:Rezwana</P>
+    <p>ID No:2400033116</p>
+    <p>Branch:CSE</p>
+    <a href="mail to:shaikrezwana8812@gmail.com">email to</a><br><br/>
+    <a href="tel:+919491393976">phone</a><br><br/>
+    <p>Courses registered:</p>
+    <ol>
+        <li>oops</li>
+        <li>mo</li>
+        <li>dbms</li>
+    </ol>
+    <ul>
+        <li>reading</li>
+        <li>playing</li>
+        <li>watching movies</li>
+    </ul>
+</body>
+</html>
